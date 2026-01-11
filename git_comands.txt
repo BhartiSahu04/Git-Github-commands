@@ -1,0 +1,12 @@
+
+  Id CommandLine
+  -- -----------
+   1 try { . "c:\Users\hp\AppData\Local\Programs\Microsoft VS... 
+   2 git status
+   3 git rm testing.py
+   4 rm .\testing.py
+   5 ls
+   6 git status
+   7 git restore testing.py
+   8 git add gitcommands ( untracked to staged)
+   9 git commit  -m " message "gitcomands( staged to tracked)
